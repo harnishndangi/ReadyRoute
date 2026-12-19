@@ -1,0 +1,32 @@
+{
+  "name": "readyroute",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ReadyRoute — Golden-hour ambulance routing and hospital pre-alert platform (Mumbai, Singularity 2.0 PS-01)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test src/lib/__tests__/*.test.ts",
+    "seed": "node --import tsx src/lib/seed-cli.ts"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.5",
+    "@types/leaflet": "^1.9.17",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.5",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

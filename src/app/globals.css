@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme inline {
+  --color-ink: #1F2933;
+  --color-ink-secondary: #4B5563;
+  --color-accent: #1D4E89;
+  --color-accent-hover: #163B68;
+  --color-live: #1E6B3A;
+  --color-reported: #8A5300;
+  --color-estimated: #5B6470;
+  --color-critical: #B42318;
+  --color-critical-hover: #911B13;
+  --color-control-border: #6B7280;
+  --color-divider: #D1D5DB;
+  --color-surface: #F5F7FA;
+  --color-card: #FFFFFF;
+
+  --font-sans: system-ui, -apple-system, "Roboto", "Segoe UI", Arial, sans-serif;
+}
+
+:root {
+  --ink: #1F2933;
+  --accent: #1D4E89;
+  --live: #1E6B3A;
+  --reported: #8A5300;
+  --estimated: #5B6470;
+  --critical: #B42318;
+  --control-border: #6B7280;
+  --surface: #F5F7FA;
+  --card: #FFFFFF;
+}
+
+html,
+body {
+  background-color: var(--surface);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Roboto", "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Enforce WCAG 2.2 AA focus rings */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Keep Leaflet crisp, calm, and without shadow clutter */
+.leaflet-container {
+  font-family: system-ui, -apple-system, "Roboto", "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+  background-color: #E5E9F0;
+  z-index: 0;
+}
+
+.leaflet-popup-content-wrapper {
+  border: 1px solid #6B7280;
+  border-radius: 8px;
+  box-shadow: none !important;
+  color: #1F2933;
+}
+
+.leaflet-popup-tip {
+  box-shadow: none !important;
+  border: 1px solid #6B7280;
+}
+
+.rr-map-pin {
+  background: transparent;
+  border: none;
+}
+
+/* Ensure table headers stay crisp */
+.rr-table th {
+  position: sticky;
+  top: 0;
+  background-color: #F5F7FA;
+  z-index: 1;
+}
